@@ -7,7 +7,7 @@ The data can be looked up by atomic number via `elements[n]`, by name
 e.g. `elements[:O]`.
 """
 module PeriodicTable
-export Element, elements, periodictable_svg, covalent_radius, vdw_radius
+export Element, elements, periodictable_svg, covalent_radius, vdw_radius, atom_diagram, open_in_browser
 
 import Unitful: u, g, cm, pm, K, J, mol, Quantity
 using PrecompileTools: @setup_workload, @compile_workload
@@ -347,6 +347,7 @@ Base.eachindex(elms::Elements) = eachindex(elms.data)
 
 include("elements.jl")
 include("radii.jl")
+include("atom.jl")
 const elements = Elements(_elements_data)
 
 @setup_workload begin
@@ -362,6 +363,9 @@ const elements = Elements(_elements_data)
         end
         sort(collect(elements); rev=true)
         periodictable_svg(io)
+        a = atom_diagram(el)
+        show(io, MIME"text/plain"(), a)
+        show(io, MIME"text/html"(), a)
     end
 end
 

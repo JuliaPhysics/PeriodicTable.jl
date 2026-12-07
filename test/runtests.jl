@@ -127,3 +127,30 @@ cols = Tables.columntable(elements)
 @test count(el -> !isnan(vdw_radius(el)), elements) == 93
 @test all(isnan, vdw_radius.(elements[[:Pm, :Po, :At, :Rn, :Fr, :Ra, :Fm, :Og]]))
 @test isnan(covalent_radius(elements[:Uue])) && isnan(vdw_radius(elements[:Uue]))
+
+for el in elements
+    a = atom_diagram(el)
+    @test sum(last, a.subshells) == el.number
+    @test [sum(c for (n, l, c) in a.subshells if n == k; init=0) for k in eachindex(el.shells)] == el.shells
+end
+O_atom = atom_diagram(elements[:O])
+@test O_atom.subshells == [(1, 's', 2), (2, 's', 2), (2, 'p', 4)]
+@test repr(O_atom) == "AtomDiagram(Oxygen)"
+O_text = sprint(show, MIME"text/plain"(), O_atom)
+@test startswith(O_text, "Oxygen (O), Z = 8\n  nucleus    8 p⁺  8 n⁰\n  shell 1 K   2  ●●\n  shell 2 L   6  ●●●●●●\n")
+@test occursin("2p  [↑↓][↑ ][↑ ]", O_text)
+@test !occursin("\e[", O_text)
+@test occursin("\e[", sprint(show, MIME"text/plain"(), O_atom; context=:color => true))
+@test occursin("3d  [↑ ][↑ ][↑ ][↑ ][↑ ]", sprint(show, MIME"text/plain"(), atom_diagram(elements[:Cr])))
+U_svg = sprint(show, MIME"image/svg+xml"(), atom_diagram(elements[:U]))
+@test length(collect(eachmatch(r"#e03131", U_svg))) == 92
+@test length(collect(eachmatch(r"#868e96", U_svg))) == 146
+@test length(collect(eachmatch(r"electron</title>", U_svg))) == 92
+@test occursin("<svg", sprint(show, MIME"text/html"(), O_atom))
+mktempdir() do dir
+    path = open_in_browser(O_atom; path=joinpath(dir, "o.html"), launch=false)
+    @test path == joinpath(dir, "o.html")
+    html = read(path, String)
+    @test startswith(html, "<!DOCTYPE html>") && occursin("Oxygen", html)
+    @test occursin("<table", read(open_in_browser(elements; path=joinpath(dir, "t.html"), launch=false), String))
+end
