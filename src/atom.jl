@@ -148,9 +148,11 @@ function open_in_browser(x; path::AbstractString=tempname() * ".html", launch::B
         show(io, MIME"text/html"(), x)
         print(io, "</body></html>")
     end
-    if launch
-        cmd = Sys.isapple() ? `open $path` : Sys.iswindows() ? `cmd /c start "" $path` : `xdg-open $path`
-        run(cmd; wait=false)
-    end
+    launch && _launch(path)
     return path
+end
+
+function _launch(path::AbstractString)
+    cmd = Sys.isapple() ? `open $path` : Sys.iswindows() ? `cmd /c start "" $path` : `xdg-open $path`
+    run(cmd; wait=false)
 end

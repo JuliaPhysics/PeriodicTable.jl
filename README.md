@@ -120,6 +120,17 @@ julia> open_in_browser(atom_diagram(elements[:U]))
 ```
 The Bohr model is a teaching picture, not how electrons really move, and the neutron count approximates the most common isotope.
 
+### Explore in 3D
+`explore` opens the whole periodic table in your web browser, next to a rotating 3D model of the selected atom and its facts and orbital diagram. Click any element to switch to it, search by name, symbol or number, and step through elements with the ← → keys. Drag to turn the atom and scroll to zoom.
+```julia
+julia> explore()               # starts on oxygen
+
+julia> explore(elements[:Fe])  # starts on iron
+```
+![Periodic table explorer](docs/explorer.png)
+
+The page is one HTML file with all element data inside it, so it needs no Julia server and can be saved or shared. The 3D view uses [three.js](https://threejs.org), which the browser loads from the jsDelivr CDN, so it needs an internet connection.
+
 ### Use as a table
 `elements` is a [Tables.jl](https://github.com/JuliaData/Tables.jl) table, so it works with DataFrames, CSV and any other Tables.jl-aware package:
 ```julia

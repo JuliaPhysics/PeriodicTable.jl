@@ -129,9 +129,9 @@ cols = Tables.columntable(elements)
 @test isnan(covalent_radius(elements[:Uue])) && isnan(vdw_radius(elements[:Uue]))
 
 for el in elements
-    a = atom_diagram(el)
-    @test sum(last, a.subshells) == el.number
-    @test [sum(c for (n, l, c) in a.subshells if n == k; init=0) for k in eachindex(el.shells)] == el.shells
+    d = atom_diagram(el)
+    @test sum(last, d.subshells) == el.number
+    @test [sum(c for (n, l, c) in d.subshells if n == k; init=0) for k in eachindex(el.shells)] == el.shells
 end
 O_atom = atom_diagram(elements[:O])
 @test O_atom.subshells == [(1, 's', 2), (2, 's', 2), (2, 'p', 4)]
@@ -153,4 +153,12 @@ mktempdir() do dir
     html = read(path, String)
     @test startswith(html, "<!DOCTYPE html>") && occursin("Oxygen", html)
     @test occursin("<table", read(open_in_browser(elements; path=joinpath(dir, "t.html"), launch=false), String))
+    page = read(explore(elements[:Fe]; path=joinpath(dir, "e.html"), launch=false), String)
+    @test startswith(page, "<!DOCTYPE html>")
+    @test !occursin("__DATA__", page) && !occursin("__START__", page)
+    @test occursin("START = 'fe'", page)
+    @test length(collect(eachmatch(r"\{\"z\":", page))) == length(elements)
+    @test occursin("\"sym\":\"U\"", page) && occursin("\"n\":146", page)
+    @test length(collect(eachmatch(r"</script>", page))) == 2
+    @test startswith(read(explore(; path=joinpath(dir, "o2.html"), launch=false), String), "<!DOCTYPE html>")
 end
