@@ -1,0 +1,162 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Periodic table explorer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;background:#0b0d12;color:#e9ecef;font-family:-apple-system,Helvetica,Arial,sans-serif;height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(520px,46vw);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"view top" "view side"}
+#top{grid-area:top;padding:14px 18px 10px;container-type:size;border-left:1px solid #1f242d;display:flex;flex-direction:column;min-height:0}
+#bar{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+#bar h1{font-size:16px;margin:0;font-weight:600;color:#adb5bd}
+#q{background:#161a22;border:1px solid #2b313c;color:#e9ecef;border-radius:6px;padding:5px 9px;font-size:13px;width:200px}
+#table{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr)) 10px repeat(2,minmax(0,1fr));gap:3px;flex:1;min-height:0}
+.cell{border-radius:4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-size:clamp(11px,min(1.9cqw,2.7cqh),22px);font-weight:700;gap:.12em;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 35%,transparent);transition:box-shadow .08s}
+.cell small{font-size:.55em;font-weight:400;opacity:.8}
+.cell:hover{box-shadow:inset 0 0 0 2px currentColor}
+.cell.sel{outline:2px solid #fff;outline-offset:1px}
+.cell.dim{opacity:.18}
+@media (max-width:1100px){body{grid-template-columns:minmax(0,1fr) minmax(320px,52%);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"top top" "view side"}#top{border-left:0;container-type:inline-size}#table{grid-template-rows:repeat(8,auto) 10px repeat(2,auto);max-height:none}.cell{height:clamp(24px,4.2vh,36px);font-size:clamp(12px,1.9vh,14px)}}
+#view{grid-area:view;position:relative;min-height:0;min-width:0;overflow:hidden}
+#view canvas{display:block;position:absolute;inset:0}
+#hint{position:absolute;bottom:10px;left:14px;font-size:11px;color:#6c757d}
+#legend{position:absolute;top:10px;left:14px;font-size:12px;color:#ced4da}
+.k{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 4px 0 10px}
+#side{grid-area:side;min-height:0;max-height:60vh;padding:12px 18px;overflow:auto;border-left:1px solid #1f242d;font-size:clamp(13px,.8vw,17px);line-height:1.5}
+.head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}#side h2{margin:0;font-size:1.85em} #side h2 small{font-size:.58em;color:#adb5bd;font-weight:400}
+.tag{display:inline-block;border-radius:4px;padding:1px 7px;font-size:.9em;margin:0}
+dl{display:grid;grid-template-columns:auto minmax(0,max-content) auto minmax(0,1fr);gap:2px 10px;margin:8px 0}dt:nth-of-type(2n){padding-left:32px}
+dt{color:#868e96;white-space:nowrap} dd{margin:0}
+.orb{display:flex;flex-wrap:wrap;gap:4px 12px;margin:6px 0} .orb div{white-space:nowrap} .orb b{display:inline-block;width:1.9em;font-size:.92em}
+.box{display:inline-block;width:1.8em;height:1.6em;border:1px solid #495057;border-radius:3px;text-align:center;font-size:.85em;margin-right:2px;line-height:1.5em}
+.sum{color:#ced4da;margin:8px 0 4px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}.sum.open{display:block} a{color:#74c0fc}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<div id="top"><div id="bar"><h1>Periodic table explorer</h1><input id="q" placeholder="Search name, symbol or number"></div><div id="table"></div></div>
+<div id="view"><div id="legend"><span class="k" style="background:#f5b300"></span>s<span class="k" style="background:#3d8bfd"></span>p<span class="k" style="background:#40c057"></span>d<span class="k" style="background:#cc5de8"></span>f<span class="k" style="background:#fa5252"></span>proton<span class="k" style="background:#adb5bd"></span>neutron</div><div id="hint">click an element · ← → to step · drag to rotate · scroll to zoom</div></div><div id="side"></div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const E = __DATA__, START = '__START__';
+const bySym = Object.fromEntries(E.map(e => [e.sym.toLowerCase(), e]));
+const table = document.getElementById('table');
+const cells = {};
+for (const e of E) {
+  const c = document.createElement('div');
+  c.className = 'cell'; c.style.gridColumn = e.x; c.style.gridRow = e.y >= 9 ? e.y + 1 : e.y;
+  c.style.background = e.bg; c.style.color = e.fg; c.title = e.name;
+  c.innerHTML = `<small>${e.z}</small>${e.sym}`;
+  c.onclick = () => location.hash = e.sym;
+  table.appendChild(c); cells[e.z] = c;
+}
+const q = document.getElementById('q');
+q.oninput = () => {
+  const s = q.value.trim().toLowerCase();
+  for (const e of E) cells[e.z].classList.toggle('dim', !!s && !(e.name.toLowerCase().includes(s) || e.sym.toLowerCase() === s || String(e.z) === s));
+};
+q.onkeydown = ev => { if (ev.key === 'Enter') { const m = E.find(e => !cells[e.z].classList.contains('dim')); if (m) location.hash = m.sym; } };
+
+const view = document.getElementById('view');
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 1000);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio); view.appendChild(renderer.domElement);
+scene.add(new THREE.AmbientLight(0xffffff, 0.55));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(5, 8, 10); scene.add(sun);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 0.6;
+const resize = () => { const w = view.clientWidth, h = view.clientHeight; camera.aspect = w / h; camera.updateProjectionMatrix(); renderer.setSize(w, h); };
+new ResizeObserver(resize).observe(view); resize();
+const col = { s: 0xf5b300, p: 0x3d8bfd, d: 0x40c057, f: 0xcc5de8 };
+const eMats = Object.fromEntries(Object.entries(col).map(([k, c]) => [k, new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.35, roughness: 0.3 })]));
+const matP = new THREE.MeshStandardMaterial({ color: 0xfa5252, roughness: 0.45 });
+const matN = new THREE.MeshStandardMaterial({ color: 0xadb5bd, roughness: 0.45 });
+const eGeo = new THREE.SphereGeometry(0.09, 16, 12);
+let atom = null, rings = [], nucleus = null;
+
+function build(e) {
+  if (atom) { scene.remove(atom); atom.traverse(o => { if (o.geometry && o.geometry !== eGeo) o.geometry.dispose(); }); }
+  atom = new THREE.Group(); scene.add(atom); rings = [];
+  const total = e.z + e.n, nucR = 0.17 * Math.cbrt(total) + 0.1;
+  const ball = new THREE.SphereGeometry(nucR / Math.cbrt(total) * 0.95, 18, 12);
+  let seed = e.z * 7919 + 1;
+  const rand = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const kinds = Array.from({ length: total }, (_, i) => i < e.z);
+  for (let i = total - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [kinds[i], kinds[j]] = [kinds[j], kinds[i]]; }
+  nucleus = new THREE.Group(); atom.add(nucleus);
+  for (let i = 0; i < total; i++) {
+    const r = nucR * Math.cbrt(rand()), y = 2 * rand() - 1, t = 2 * Math.PI * rand(), q = Math.sqrt(1 - y * y);
+    const m = new THREE.Mesh(ball, kinds[i] ? matP : matN);
+    m.position.set(r * q * Math.cos(t), r * y, r * q * Math.sin(t)); nucleus.add(m);
+  }
+  e.shells.forEach((sh, k) => {
+    const R = nucR + 0.9 + k * 0.7, g = new THREE.Group();
+    g.rotation.set((k * 0.9 + 0.35) % Math.PI, (k * 1.7) % Math.PI, 0);
+    g.add(new THREE.Mesh(new THREE.TorusGeometry(R, 0.008, 6, 160), new THREE.MeshBasicMaterial({ color: 0x5c6570, transparent: true, opacity: 0.7 })));
+    const spin = new THREE.Group(); g.add(spin);
+    [...sh].forEach((l, i) => { const m = new THREE.Mesh(eGeo, eMats[l]); const a = 2 * Math.PI * i / sh.length; m.position.set(R * Math.cos(a), R * Math.sin(a), 0); spin.add(m); });
+    atom.add(g); rings.push({ spin, speed: 0.9 / Math.pow(R, 1.5) });
+  });
+  const outer = nucR + 0.9 + (e.shells.length - 1) * 0.7;
+  const dir = camera.position.clone().normalize();
+  camera.position.copy(dir.lengthSq() ? dir : new THREE.Vector3(0, 0.2, 1).normalize()).multiplyScalar(outer * 2.9 + 1);
+}
+
+const sup = { '⁰': 0, '¹': 1, '²': 2, '³': 3, '⁴': 4, '⁵': 5, '⁶': 6, '⁷': 7, '⁸': 8, '⁹': 9 };
+const boxes = { s: 1, p: 3, d: 5, f: 7 }, hex = { s: '#f5b300', p: '#3d8bfd', d: '#40c057', f: '#cc5de8' };
+function orbitals(config) {
+  return config.split(' ').map(t => {
+    const m = t.match(/^(\d)([spdf])(\S+)$/); if (!m) return '';
+    const n = [...m[3]].reduce((a, c) => 10 * a + sup[c], 0), b = boxes[m[2]], cs = Array(b).fill('');
+    for (let i = 0; i < n; i++) cs[i % b] = i < b ? '↑' : '↑↓';
+    return `<div><b style="color:${hex[m[2]]}">${m[1]}${m[2]}</b>${cs.map(c => `<span class="box">${c}</span>`).join('')}</div>`;
+  }).join('');
+}
+const fmt = (v, u) => v === null ? '—' : `${v} ${u}`;
+const sideEl = document.getElementById('side');
+function fit() {
+  const sum = sideEl.querySelector('.sum'), over = () => sideEl.scrollHeight > sideEl.clientHeight + 1;
+  sideEl.style.fontSize = '';
+  if (sum) { sum.style.display = ''; sum.style.webkitLineClamp = ''; }
+  let f = parseFloat(getComputedStyle(sideEl).fontSize);
+  const shrink = min => { while (over() && f > min) { f -= .5; sideEl.style.fontSize = f + 'px'; } };
+  shrink(12);
+  for (let n = 3; sum && n >= 1 && over(); n--) sum.style.webkitLineClamp = n;
+  if (sum && over()) sum.style.display = 'none';
+  shrink(9);
+}
+addEventListener('resize', () => { if (!sideEl.querySelector('.sum.open')) fit(); });
+function side(e) {
+  document.getElementById('side').innerHTML = `
+    <div class="head"><h2>${e.name} <small>${e.sym} · ${e.z}</small></h2><span class="tag" style="background:${e.bg};color:${e.fg}">${e.cat}</span></div>
+    <dl>
+      <dt>Protons</dt><dd>${e.z}</dd><dt>Neutrons</dt><dd title="most common isotope, approx.">${e.n}</dd>
+      <dt>Electrons</dt><dd>${e.z}</dd><dt>Shells</dt><dd>${e.shells.map(s => s.length).join(' · ')}</dd>
+      <dt>Mass</dt><dd>${fmt(e.mass, 'u')}</dd><dt>Phase</dt><dd>${e.phase || '—'}</dd>
+      <dt>Melts</dt><dd>${fmt(e.melt, 'K')}</dd><dt>Boils</dt><dd>${fmt(e.boil, 'K')}</dd>
+      <dt>Density</dt><dd>${fmt(e.density, 'g/cm³')}</dd><dt>Discovery</dt><dd>${e.disc || '—'}</dd>
+    </dl>
+    <div class="orb">${orbitals(e.config)}</div>
+    <p class="sum" onclick="this.classList.toggle('open')">${e.summary}</p>${e.src ? `<a href="${e.src}" target="_blank" rel="noopener">Source</a>` : ''}`;
+}
+
+let cur = null;
+function select() {
+  const e = bySym[decodeURIComponent(location.hash.slice(1)).toLowerCase()] || bySym[START];
+  if (cur) cells[cur.z].classList.remove('sel');
+  cur = e; cells[e.z].classList.add('sel');
+  document.title = `${e.name} · Periodic table explorer`;
+  build(e); side(e); fit();
+}
+addEventListener('hashchange', select);
+addEventListener('keydown', ev => {
+  if (ev.target === q) return;
+  const d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0;
+  if (d) { const z = Math.min(Math.max(cur.z + d, 1), E.length); location.hash = E.find(x => x.z === z).sym; }
+});
+select();
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = clock.getDelta();
+  rings.forEach(r => r.spin.rotation.z += r.speed * dt);
+  if (nucleus) nucleus.rotation.y += 0.1 * dt;
+  controls.update(); renderer.render(scene, camera);
+});
+</script></body></html>

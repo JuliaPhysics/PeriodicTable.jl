@@ -101,6 +101,36 @@ julia> vdw_radius(elements[:C])
 ```
 Covalent radii are the single-bond values of [Pyykkö & Atsumi, Chem. Eur. J. 15, 186 (2009)](https://doi.org/10.1002/chem.200800987) for elements 1 to 118. Van der Waals radii are from Table 1 of [Alvarez, Dalton Trans. 42, 8617 (2013)](https://doi.org/10.1039/C3DT50599E). Elements without a published value return `NaN` pm. For more radius definitions, see [Mendeleev.jl](https://github.com/Eben60/Mendeleev.jl).
 
+### Inside an atom
+`atom_diagram` shows protons and neutrons, electrons per shell colored by orbital type (s, p, d, f), and the orbital box diagram. In the REPL it prints a compact text view:
+```julia
+julia> atom_diagram(elements[:O])
+Oxygen (O), Z = 8
+  nucleus    8 p⁺  8 n⁰
+  shell 1 K   2  ●●
+  shell 2 L   6  ●●●●●●
+  orbitals
+    1s  [↑↓]
+    2s  [↑↓]
+    2p  [↑↓][↑ ][↑ ]
+```
+In Jupyter, Pluto and VS Code it renders as an animated Bohr-model picture. From the REPL, `open_in_browser` opens that picture in your web browser; it works for `elements` and single elements too:
+```julia
+julia> open_in_browser(atom_diagram(elements[:U]))
+```
+The Bohr model is a teaching picture, not how electrons really move, and the neutron count approximates the most common isotope.
+
+### Explore in 3D
+`explore` opens the whole periodic table in your web browser, next to a rotating 3D model of the selected atom and its facts and orbital diagram. Click any element to switch to it, search by name, symbol or number, and step through elements with the ← → keys. Drag to turn the atom and scroll to zoom.
+```julia
+julia> explore()               # starts on oxygen
+
+julia> explore(elements[:Fe])  # starts on iron
+```
+![Periodic table explorer](docs/explorer.png)
+
+The page is one HTML file with all element data inside it, so it needs no Julia server and can be saved or shared. The 3D view uses [three.js](https://threejs.org), which the browser loads from the jsDelivr CDN, so it needs an internet connection.
+
 ### Use as a table
 `elements` is a [Tables.jl](https://github.com/JuliaData/Tables.jl) table, so it works with DataFrames, CSV and any other Tables.jl-aware package:
 ```julia
