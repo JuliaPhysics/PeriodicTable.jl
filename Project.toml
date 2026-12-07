@@ -1,17 +1,27 @@
 name = "PeriodicTable"
 uuid = "7b2266bf-644c-5ea3-82d8-af4bbd25a884"
-version = "1.2.1"
+version = "1.3.0"
 
 [deps]
-Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
 
+[weakdeps]
+Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
+
+[extensions]
+PeriodicTableTablesExt = "Tables"
+
 [compat]
-julia = "1"
-Unitful = "1.0"
+PrecompileTools = "1"
+Tables = "1"
+Unitful = "1"
+julia = "1.10"
 
 [extras]
+Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [targets]
-test = ["Test"]
+test = ["Base64", "Tables", "Test"]

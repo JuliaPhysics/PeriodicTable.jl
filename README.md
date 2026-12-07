@@ -90,6 +90,24 @@ SVG scales without loss and converts to PDF or EPS (for example with Inkscape or
 
 ![Periodic table chart](docs/periodic_table.svg)
 
+### Use as a table
+`elements` is a [Tables.jl](https://github.com/JuliaData/Tables.jl) table, so it works with DataFrames, CSV and any other Tables.jl-aware package:
+```julia
+julia> using PeriodicTable, DataFrames
+
+julia> df = DataFrame(elements);
+
+julia> filter(:phase => ==("Liquid"), df).name
+2-element Vector{String}:
+ "Bromine"
+ "Mercury"
+```
+```julia
+julia> using CSV
+
+julia> CSV.write("elements.csv", elements)
+```
+
 ### Data by
 The data used for this package has been pulled up in parts from [here](https://github.com/Bowserinator/Periodic-Table-JSON). Atomic weights are from the [IUPAC 2021 tabulation](https://iupac.qmul.ac.uk/AtWt/)
 

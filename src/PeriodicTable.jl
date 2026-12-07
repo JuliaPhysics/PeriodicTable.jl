@@ -1,5 +1,3 @@
-__precompile__(true)
-
 """
 The PeriodicTable module exports an `elements` variable that stores
 data (of type `Element`) on every element in the periodic table.
@@ -12,6 +10,7 @@ module PeriodicTable
 export Element, elements, periodictable_svg
 
 import Unitful: u, g, cm, K, J, mol, Quantity
+using PrecompileTools: @setup_workload, @compile_workload
 
 """
 Element composite type
@@ -169,13 +168,7 @@ Base.get(e::Elements, i::Symbol, default) = get(e.bysymbol, i, default)
 # support iterating over elements
 Base.eltype(e::Elements) = Element
 Base.length(e::Elements) = length(e.data)
-if VERSION < v"0.7-"
-    Base.start(e::Elements) = start(e.data)
-    Base.next(e::Elements, i) = next(e.data, i)
-    Base.done(e::Elements, i) = done(e.data, i)
-else
-    Base.iterate(e::Elements, state...) = iterate(e.data, state...)
-end
+Base.iterate(e::Elements, state...) = iterate(e.data, state...)
 
 # compact one-line printing
 Base.show(io::IO, e::Elements) = print(io, "Elements(…", length(e), " elements…)")
@@ -354,5 +347,21 @@ Base.eachindex(elms::Elements) = eachindex(elms.data)
 
 include("elements.jl")
 const elements = Elements(_elements_data)
+
+@setup_workload begin
+    io = IOBuffer()
+    @compile_workload begin
+        el = elements[8]
+        elements["oxygen"] === elements[:O] === el
+        elements[1:2]
+        get(elements, :Uue, el)
+        for x in (el, elements), m in (MIME"text/plain"(), MIME"text/html"())
+            show(io, x)
+            show(io, m, x)
+        end
+        sort(collect(elements); rev=true)
+        periodictable_svg(io)
+    end
+end
 
 end
