@@ -90,6 +90,17 @@ SVG scales without loss and converts to PDF or EPS (for example with Inkscape or
 
 ![Periodic table chart](docs/periodic_table.svg)
 
+### Atomic radii
+`covalent_radius` and `vdw_radius` return radii in picometres, as Unitful quantities:
+```julia
+julia> covalent_radius(elements[:C])
+75.0 pm
+
+julia> vdw_radius(elements[:C])
+177.0 pm
+```
+Covalent radii are the single-bond values of [Pyykkö & Atsumi, Chem. Eur. J. 15, 186 (2009)](https://doi.org/10.1002/chem.200800987) for elements 1 to 118. Van der Waals radii are from Table 1 of [Alvarez, Dalton Trans. 42, 8617 (2013)](https://doi.org/10.1039/C3DT50599E). Elements without a published value return `NaN` pm. For more radius definitions, see [Mendeleev.jl](https://github.com/Eben60/Mendeleev.jl).
+
 ### Use as a table
 `elements` is a [Tables.jl](https://github.com/JuliaData/Tables.jl) table, so it works with DataFrames, CSV and any other Tables.jl-aware package:
 ```julia

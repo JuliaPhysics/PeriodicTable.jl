@@ -112,3 +112,18 @@ cols = Tables.columntable(elements)
 @test cols.atomic_mass[1] == elements[1].atomic_mass
 @test Tables.rowtable(elements)[26].name == "Iron"
 @test Tables.columnnames(first(Tables.rows(elements))) == fieldnames(Element)
+
+@test length(PeriodicTable._covalent_radii_pm) == length(PeriodicTable._vdw_radii_pm) == 118
+@test covalent_radius(elements[:H]) === 32.0u"pm"
+@test covalent_radius(elements[:C]) === 75.0u"pm"
+@test covalent_radius(elements[:Fe]) === 116.0u"pm"
+@test covalent_radius(elements[:Og]) === 157.0u"pm"
+@test all(el -> !isnan(covalent_radius(el)), elements[1:118])
+@test vdw_radius(elements[:H]) === 120.0u"pm"
+@test vdw_radius(elements[:C]) === 177.0u"pm"
+@test vdw_radius(elements[:Ar]) === 183.0u"pm"
+@test vdw_radius(elements[:Xe]) === 206.0u"pm"
+@test vdw_radius(elements[:Es]) === 270.0u"pm"
+@test count(el -> !isnan(vdw_radius(el)), elements) == 93
+@test all(isnan, vdw_radius.(elements[[:Pm, :Po, :At, :Rn, :Fr, :Ra, :Fm, :Og]]))
+@test isnan(covalent_radius(elements[:Uue])) && isnan(vdw_radius(elements[:Uue]))

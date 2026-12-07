@@ -7,9 +7,9 @@ The data can be looked up by atomic number via `elements[n]`, by name
 e.g. `elements[:O]`.
 """
 module PeriodicTable
-export Element, elements, periodictable_svg
+export Element, elements, periodictable_svg, covalent_radius, vdw_radius
 
-import Unitful: u, g, cm, K, J, mol, Quantity
+import Unitful: u, g, cm, pm, K, J, mol, Quantity
 using PrecompileTools: @setup_workload, @compile_workload
 
 """
@@ -346,6 +346,7 @@ Base.isless(elm1::Element, elm2::Element) = elm1.number < elm2.number
 Base.eachindex(elms::Elements) = eachindex(elms.data)
 
 include("elements.jl")
+include("radii.jl")
 const elements = Elements(_elements_data)
 
 @setup_workload begin
