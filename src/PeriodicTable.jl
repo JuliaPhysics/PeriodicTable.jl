@@ -9,7 +9,7 @@ The data can be looked up by atomic number via `elements[n]`, by name
 e.g. `elements[:O]`.
 """
 module PeriodicTable
-export Element, elements
+export Element, elements, periodictable_svg
 
 import Unitful: u, g, cm, K, J, mol, Quantity
 
@@ -269,6 +269,69 @@ function Base.show(io::IO, ::MIME"text/html", e::PeriodicTable.Elements)
     end
     print(io, "\n</table>")
 end
+
+const _svg_legend = [
+    ("alkali metal", "alkali metal"),
+    ("alkaline earth metal", "alkaline earth metal"),
+    ("transition metal", "transition metal"),
+    ("post-transition metal", "post-transition metal"),
+    ("metalloid", "metalloid"),
+    ("nonmetal", "diatomic nonmetal"),
+    ("noble gas", "noble gas"),
+    ("lanthanide", "lanthanide"),
+    ("actinide", "actinide"),
+    ("unknown properties", "unknown, probably metalloid"),
+]
+
+"""
+    periodictable_svg(io::IO, e=elements; font_family="Helvetica, Arial, sans-serif")
+    periodictable_svg(filename::AbstractString, e=elements; font_family=...)
+
+Write the periodic table as a standalone SVG chart, colored by category, with group
+and period numbers and a legend. Each cell shows the atomic number, atomic mass,
+symbol and name. SVG scales without loss and converts to PDF or EPS for publications.
+"""
+function periodictable_svg(io::IO, e::Elements=elements;
+                           font_family::AbstractString="Helvetica, Arial, sans-serif")
+    c, s, x0, y0, fgap = 64, 61, 28, 24, 16
+    cellx(x) = x0 + (x - 1) * c
+    celly(y) = y0 + (y - 1) * c + (y >= 9 ? fgap : 0)
+    width, height = x0 + 18c + 8, y0 + 10c + fgap + 8
+    println(io, """<svg xmlns="http://www.w3.org/2000/svg" width="$width" height="$height" viewBox="0 0 $width $height" font-family="$font_family">""")
+    println(io, """<rect width="$width" height="$height" fill="#ffffff"/>""")
+    for x in 1:18
+        top = minimum(el.ypos for el in e if el.xpos == x && el.ypos <= 7)
+        println(io, """<text x="$(cellx(x) + s / 2)" y="$(celly(top) - 6)" font-size="11" fill="#555555" text-anchor="middle">$x</text>""")
+    end
+    for p in 1:8
+        println(io, """<text x="$(x0 - 8)" y="$(celly(p) + s / 2 + 4)" font-size="11" fill="#555555" text-anchor="end">$p</text>""")
+    end
+    lx, ly = cellx(3) + 8, y0 + 8
+    for (i, (label, category)) in enumerate(_svg_legend)
+        bg, fg = _clrs[category]
+        x, y = lx + 190 * ((i - 1) ÷ 5), ly + 22 * ((i - 1) % 5)
+        println(io, """<rect x="$x" y="$y" width="14" height="14" rx="3" fill="$bg" stroke="$fg"/>""")
+        println(io, """<text x="$(x + 20)" y="$(y + 11)" font-size="12" fill="#333333">$label</text>""")
+    end
+    for el in e
+        bg, fg = _clrs[el.category]
+        x, y = cellx(el.xpos), celly(el.ypos)
+        m = el.atomic_mass.val
+        mass = isinteger(m) ? "[$(Int(m))]" : string(round(m; digits=3))
+        fit = length(el.name) > 11 ? """ textLength="$(s - 6)" lengthAdjust="spacingAndGlyphs\"""" : ""
+        println(io, """<g fill="$fg">""")
+        println(io, """<rect x="$x" y="$y" width="$s" height="$s" rx="6" fill="$bg" stroke="$fg" stroke-opacity="0.35"/>""")
+        println(io, """<text x="$(x + 5)" y="$(y + 13)" font-size="10">$(el.number)</text>""")
+        println(io, """<text x="$(x + s - 5)" y="$(y + 13)" font-size="9" text-anchor="end">$mass</text>""")
+        println(io, """<text x="$(x + s / 2)" y="$(y + 38)" font-size="20" font-weight="bold" text-anchor="middle">$(el.symbol)</text>""")
+        println(io, """<text x="$(x + s / 2)" y="$(y + s - 6)" font-size="7.5" text-anchor="middle"$fit>$(el.name)</text>""")
+        println(io, "</g>")
+    end
+    println(io, "</svg>")
+end
+
+periodictable_svg(filename::AbstractString, e::Elements=elements; kwargs...) =
+    open(io -> periodictable_svg(io, e; kwargs...), filename, "w")
 
 # For Vscode
 function Base.show(io::IO, ::MIME"juliavscode/html", e::PeriodicTable.Elements)
