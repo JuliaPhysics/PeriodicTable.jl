@@ -99,3 +99,15 @@ a = [ 1.008, 4.002602, 6.94, 9.0121831, 10.81, 12.011, 14.007, 15.999, 18.998403
         251.0, 252.0, 257.0, 258.0, 259.0, 262.0, 267.0, 270.0, 269.0, 270.0, 270.0, 278.0, 281.0, 281.0, 285.0,
         286.0, 289.0, 289.0, 293.0, 293.0, 294.0 ]
 @test all(map(z->isequal(ustrip(elements[z].atomic_mass), a[z]), eachindex(a)))
+@test elements[:Uue].discovered_by == ""
+
+svg = sprint(periodictable_svg)
+@test startswith(svg, "<svg ") && endswith(svg, "</svg>\n")
+@test length(collect(eachmatch(r"stroke-opacity", svg))) == length(elements)
+@test occursin(">Oxygen</text>", svg) && occursin(">Ununennium</text>", svg)
+@test occursin("font-family=\"CMU Serif\"", sprint(io -> periodictable_svg(io; font_family="CMU Serif")))
+mktempdir() do dir
+    path = joinpath(dir, "table.svg")
+    periodictable_svg(path)
+    @test read(path, String) == svg
+end

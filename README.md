@@ -79,6 +79,17 @@ julia> elements[1:4]
  
  A nice interactive visualization of the periodic table, based on PeriodicTable.jl, can be found [here](https://github.com/lancebeet/julia-scripts#periodictabletoyjl).
 
+### Periodic table chart for publications
+`periodictable_svg` writes the whole table as a standalone SVG, colored by category, with group and period numbers and a legend:
+```julia
+julia> periodictable_svg("periodic_table.svg")
+
+julia> periodictable_svg("periodic_table.svg"; font_family="CMU Serif")
+```
+SVG scales without loss and converts to PDF or EPS (for example with Inkscape or `rsvg-convert`) for LaTeX and other publishing tools.
+
+![Periodic table chart](docs/periodic_table.svg)
+
 ### Data by
 The data used for this package has been pulled up in parts from [here](https://github.com/Bowserinator/Periodic-Table-JSON). Atomic weights are from the [IUPAC 2021 tabulation](https://iupac.qmul.ac.uk/AtWt/)
 

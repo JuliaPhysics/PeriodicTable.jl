@@ -1,0 +1,882 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1188" height="688" viewBox="0 0 1188 688" font-family="Helvetica, Arial, sans-serif">
+<rect width="1188" height="688" fill="#ffffff"/>
+<text x="58.5" y="18" font-size="11" fill="#555555" text-anchor="middle">1</text>
+<text x="122.5" y="82" font-size="11" fill="#555555" text-anchor="middle">2</text>
+<text x="186.5" y="210" font-size="11" fill="#555555" text-anchor="middle">3</text>
+<text x="250.5" y="210" font-size="11" fill="#555555" text-anchor="middle">4</text>
+<text x="314.5" y="210" font-size="11" fill="#555555" text-anchor="middle">5</text>
+<text x="378.5" y="210" font-size="11" fill="#555555" text-anchor="middle">6</text>
+<text x="442.5" y="210" font-size="11" fill="#555555" text-anchor="middle">7</text>
+<text x="506.5" y="210" font-size="11" fill="#555555" text-anchor="middle">8</text>
+<text x="570.5" y="210" font-size="11" fill="#555555" text-anchor="middle">9</text>
+<text x="634.5" y="210" font-size="11" fill="#555555" text-anchor="middle">10</text>
+<text x="698.5" y="210" font-size="11" fill="#555555" text-anchor="middle">11</text>
+<text x="762.5" y="210" font-size="11" fill="#555555" text-anchor="middle">12</text>
+<text x="826.5" y="82" font-size="11" fill="#555555" text-anchor="middle">13</text>
+<text x="890.5" y="82" font-size="11" fill="#555555" text-anchor="middle">14</text>
+<text x="954.5" y="82" font-size="11" fill="#555555" text-anchor="middle">15</text>
+<text x="1018.5" y="82" font-size="11" fill="#555555" text-anchor="middle">16</text>
+<text x="1082.5" y="82" font-size="11" fill="#555555" text-anchor="middle">17</text>
+<text x="1146.5" y="18" font-size="11" fill="#555555" text-anchor="middle">18</text>
+<text x="20" y="58.5" font-size="11" fill="#555555" text-anchor="end">1</text>
+<text x="20" y="122.5" font-size="11" fill="#555555" text-anchor="end">2</text>
+<text x="20" y="186.5" font-size="11" fill="#555555" text-anchor="end">3</text>
+<text x="20" y="250.5" font-size="11" fill="#555555" text-anchor="end">4</text>
+<text x="20" y="314.5" font-size="11" fill="#555555" text-anchor="end">5</text>
+<text x="20" y="378.5" font-size="11" fill="#555555" text-anchor="end">6</text>
+<text x="20" y="442.5" font-size="11" fill="#555555" text-anchor="end">7</text>
+<text x="20" y="506.5" font-size="11" fill="#555555" text-anchor="end">8</text>
+<rect x="164" y="32" width="14" height="14" rx="3" fill="#d8f8ff" stroke="#00758c"/>
+<text x="184" y="43" font-size="12" fill="#333333">alkali metal</text>
+<rect x="164" y="54" width="14" height="14" rx="3" fill="#ffe7e7" stroke="#d60024"/>
+<text x="184" y="65" font-size="12" fill="#333333">alkaline earth metal</text>
+<rect x="164" y="76" width="14" height="14" rx="3" fill="#f3e8fd" stroke="#6232ec"/>
+<text x="184" y="87" font-size="12" fill="#333333">transition metal</text>
+<rect x="164" y="98" width="14" height="14" rx="3" fill="#d6f9e8" stroke="#227754"/>
+<text x="184" y="109" font-size="12" fill="#333333">post-transition metal</text>
+<rect x="164" y="120" width="14" height="14" rx="3" fill="#fef7e0" stroke="#945700"/>
+<text x="184" y="131" font-size="12" fill="#333333">metalloid</text>
+<rect x="354" y="32" width="14" height="14" rx="3" fill="#e2eeff" stroke="#0060f0"/>
+<text x="374" y="43" font-size="12" fill="#333333">nonmetal</text>
+<rect x="354" y="54" width="14" height="14" rx="3" fill="#ffe7eb" stroke="#cd1d5e"/>
+<text x="374" y="65" font-size="12" fill="#333333">noble gas</text>
+<rect x="354" y="76" width="14" height="14" rx="3" fill="#dff3ff" stroke="#003355"/>
+<text x="374" y="87" font-size="12" fill="#333333">lanthanide</text>
+<rect x="354" y="98" width="14" height="14" rx="3" fill="#ffe6d4" stroke="#c73200"/>
+<text x="374" y="109" font-size="12" fill="#333333">actinide</text>
+<rect x="354" y="120" width="14" height="14" rx="3" fill="#e7e7ea" stroke="#3f374f"/>
+<text x="374" y="131" font-size="12" fill="#333333">unknown properties</text>
+<g fill="#0060f0">
+<rect x="28" y="24" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="33" y="37" font-size="10">1</text>
+<text x="84" y="37" font-size="9" text-anchor="end">1.008</text>
+<text x="58.5" y="62" font-size="20" font-weight="bold" text-anchor="middle">H</text>
+<text x="58.5" y="79" font-size="7.5" text-anchor="middle">Hydrogen</text>
+</g>
+<g fill="#cd1d5e">
+<rect x="1116" y="24" width="61" height="61" rx="6" fill="#ffe7eb" stroke="#cd1d5e" stroke-opacity="0.35"/>
+<text x="1121" y="37" font-size="10">2</text>
+<text x="1172" y="37" font-size="9" text-anchor="end">4.003</text>
+<text x="1146.5" y="62" font-size="20" font-weight="bold" text-anchor="middle">He</text>
+<text x="1146.5" y="79" font-size="7.5" text-anchor="middle">Helium</text>
+</g>
+<g fill="#00758c">
+<rect x="28" y="88" width="61" height="61" rx="6" fill="#d8f8ff" stroke="#00758c" stroke-opacity="0.35"/>
+<text x="33" y="101" font-size="10">3</text>
+<text x="84" y="101" font-size="9" text-anchor="end">6.94</text>
+<text x="58.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">Li</text>
+<text x="58.5" y="143" font-size="7.5" text-anchor="middle">Lithium</text>
+</g>
+<g fill="#d60024">
+<rect x="92" y="88" width="61" height="61" rx="6" fill="#ffe7e7" stroke="#d60024" stroke-opacity="0.35"/>
+<text x="97" y="101" font-size="10">4</text>
+<text x="148" y="101" font-size="9" text-anchor="end">9.012</text>
+<text x="122.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">Be</text>
+<text x="122.5" y="143" font-size="7.5" text-anchor="middle">Beryllium</text>
+</g>
+<g fill="#945700">
+<rect x="796" y="88" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="801" y="101" font-size="10">5</text>
+<text x="852" y="101" font-size="9" text-anchor="end">10.81</text>
+<text x="826.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">B</text>
+<text x="826.5" y="143" font-size="7.5" text-anchor="middle">Boron</text>
+</g>
+<g fill="#0060f0">
+<rect x="860" y="88" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="865" y="101" font-size="10">6</text>
+<text x="916" y="101" font-size="9" text-anchor="end">12.011</text>
+<text x="890.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">C</text>
+<text x="890.5" y="143" font-size="7.5" text-anchor="middle">Carbon</text>
+</g>
+<g fill="#0060f0">
+<rect x="924" y="88" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="929" y="101" font-size="10">7</text>
+<text x="980" y="101" font-size="9" text-anchor="end">14.007</text>
+<text x="954.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">N</text>
+<text x="954.5" y="143" font-size="7.5" text-anchor="middle">Nitrogen</text>
+</g>
+<g fill="#0060f0">
+<rect x="988" y="88" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="993" y="101" font-size="10">8</text>
+<text x="1044" y="101" font-size="9" text-anchor="end">15.999</text>
+<text x="1018.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">O</text>
+<text x="1018.5" y="143" font-size="7.5" text-anchor="middle">Oxygen</text>
+</g>
+<g fill="#0060f0">
+<rect x="1052" y="88" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="1057" y="101" font-size="10">9</text>
+<text x="1108" y="101" font-size="9" text-anchor="end">18.998</text>
+<text x="1082.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">F</text>
+<text x="1082.5" y="143" font-size="7.5" text-anchor="middle">Fluorine</text>
+</g>
+<g fill="#cd1d5e">
+<rect x="1116" y="88" width="61" height="61" rx="6" fill="#ffe7eb" stroke="#cd1d5e" stroke-opacity="0.35"/>
+<text x="1121" y="101" font-size="10">10</text>
+<text x="1172" y="101" font-size="9" text-anchor="end">20.18</text>
+<text x="1146.5" y="126" font-size="20" font-weight="bold" text-anchor="middle">Ne</text>
+<text x="1146.5" y="143" font-size="7.5" text-anchor="middle">Neon</text>
+</g>
+<g fill="#00758c">
+<rect x="28" y="152" width="61" height="61" rx="6" fill="#d8f8ff" stroke="#00758c" stroke-opacity="0.35"/>
+<text x="33" y="165" font-size="10">11</text>
+<text x="84" y="165" font-size="9" text-anchor="end">22.99</text>
+<text x="58.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">Na</text>
+<text x="58.5" y="207" font-size="7.5" text-anchor="middle">Sodium</text>
+</g>
+<g fill="#d60024">
+<rect x="92" y="152" width="61" height="61" rx="6" fill="#ffe7e7" stroke="#d60024" stroke-opacity="0.35"/>
+<text x="97" y="165" font-size="10">12</text>
+<text x="148" y="165" font-size="9" text-anchor="end">24.305</text>
+<text x="122.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">Mg</text>
+<text x="122.5" y="207" font-size="7.5" text-anchor="middle">Magnesium</text>
+</g>
+<g fill="#227754">
+<rect x="796" y="152" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="801" y="165" font-size="10">13</text>
+<text x="852" y="165" font-size="9" text-anchor="end">26.982</text>
+<text x="826.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">Al</text>
+<text x="826.5" y="207" font-size="7.5" text-anchor="middle">Aluminium</text>
+</g>
+<g fill="#945700">
+<rect x="860" y="152" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="865" y="165" font-size="10">14</text>
+<text x="916" y="165" font-size="9" text-anchor="end">28.085</text>
+<text x="890.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">Si</text>
+<text x="890.5" y="207" font-size="7.5" text-anchor="middle">Silicon</text>
+</g>
+<g fill="#0060f0">
+<rect x="924" y="152" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="929" y="165" font-size="10">15</text>
+<text x="980" y="165" font-size="9" text-anchor="end">30.974</text>
+<text x="954.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">P</text>
+<text x="954.5" y="207" font-size="7.5" text-anchor="middle">Phosphorus</text>
+</g>
+<g fill="#0060f0">
+<rect x="988" y="152" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="993" y="165" font-size="10">16</text>
+<text x="1044" y="165" font-size="9" text-anchor="end">32.06</text>
+<text x="1018.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">S</text>
+<text x="1018.5" y="207" font-size="7.5" text-anchor="middle">Sulfur</text>
+</g>
+<g fill="#0060f0">
+<rect x="1052" y="152" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="1057" y="165" font-size="10">17</text>
+<text x="1108" y="165" font-size="9" text-anchor="end">35.45</text>
+<text x="1082.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">Cl</text>
+<text x="1082.5" y="207" font-size="7.5" text-anchor="middle">Chlorine</text>
+</g>
+<g fill="#cd1d5e">
+<rect x="1116" y="152" width="61" height="61" rx="6" fill="#ffe7eb" stroke="#cd1d5e" stroke-opacity="0.35"/>
+<text x="1121" y="165" font-size="10">18</text>
+<text x="1172" y="165" font-size="9" text-anchor="end">39.95</text>
+<text x="1146.5" y="190" font-size="20" font-weight="bold" text-anchor="middle">Ar</text>
+<text x="1146.5" y="207" font-size="7.5" text-anchor="middle">Argon</text>
+</g>
+<g fill="#00758c">
+<rect x="28" y="216" width="61" height="61" rx="6" fill="#d8f8ff" stroke="#00758c" stroke-opacity="0.35"/>
+<text x="33" y="229" font-size="10">19</text>
+<text x="84" y="229" font-size="9" text-anchor="end">39.098</text>
+<text x="58.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">K</text>
+<text x="58.5" y="271" font-size="7.5" text-anchor="middle">Potassium</text>
+</g>
+<g fill="#d60024">
+<rect x="92" y="216" width="61" height="61" rx="6" fill="#ffe7e7" stroke="#d60024" stroke-opacity="0.35"/>
+<text x="97" y="229" font-size="10">20</text>
+<text x="148" y="229" font-size="9" text-anchor="end">40.078</text>
+<text x="122.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Ca</text>
+<text x="122.5" y="271" font-size="7.5" text-anchor="middle">Calcium</text>
+</g>
+<g fill="#6232ec">
+<rect x="156" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="161" y="229" font-size="10">21</text>
+<text x="212" y="229" font-size="9" text-anchor="end">44.956</text>
+<text x="186.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Sc</text>
+<text x="186.5" y="271" font-size="7.5" text-anchor="middle">Scandium</text>
+</g>
+<g fill="#6232ec">
+<rect x="220" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="225" y="229" font-size="10">22</text>
+<text x="276" y="229" font-size="9" text-anchor="end">47.867</text>
+<text x="250.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Ti</text>
+<text x="250.5" y="271" font-size="7.5" text-anchor="middle">Titanium</text>
+</g>
+<g fill="#6232ec">
+<rect x="284" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="289" y="229" font-size="10">23</text>
+<text x="340" y="229" font-size="9" text-anchor="end">50.942</text>
+<text x="314.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">V</text>
+<text x="314.5" y="271" font-size="7.5" text-anchor="middle">Vanadium</text>
+</g>
+<g fill="#6232ec">
+<rect x="348" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="353" y="229" font-size="10">24</text>
+<text x="404" y="229" font-size="9" text-anchor="end">51.996</text>
+<text x="378.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Cr</text>
+<text x="378.5" y="271" font-size="7.5" text-anchor="middle">Chromium</text>
+</g>
+<g fill="#6232ec">
+<rect x="412" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="417" y="229" font-size="10">25</text>
+<text x="468" y="229" font-size="9" text-anchor="end">54.938</text>
+<text x="442.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Mn</text>
+<text x="442.5" y="271" font-size="7.5" text-anchor="middle">Manganese</text>
+</g>
+<g fill="#6232ec">
+<rect x="476" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="481" y="229" font-size="10">26</text>
+<text x="532" y="229" font-size="9" text-anchor="end">55.845</text>
+<text x="506.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Fe</text>
+<text x="506.5" y="271" font-size="7.5" text-anchor="middle">Iron</text>
+</g>
+<g fill="#6232ec">
+<rect x="540" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="545" y="229" font-size="10">27</text>
+<text x="596" y="229" font-size="9" text-anchor="end">58.933</text>
+<text x="570.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Co</text>
+<text x="570.5" y="271" font-size="7.5" text-anchor="middle">Cobalt</text>
+</g>
+<g fill="#6232ec">
+<rect x="604" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="609" y="229" font-size="10">28</text>
+<text x="660" y="229" font-size="9" text-anchor="end">58.693</text>
+<text x="634.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Ni</text>
+<text x="634.5" y="271" font-size="7.5" text-anchor="middle">Nickel</text>
+</g>
+<g fill="#6232ec">
+<rect x="668" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="673" y="229" font-size="10">29</text>
+<text x="724" y="229" font-size="9" text-anchor="end">63.546</text>
+<text x="698.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Cu</text>
+<text x="698.5" y="271" font-size="7.5" text-anchor="middle">Copper</text>
+</g>
+<g fill="#6232ec">
+<rect x="732" y="216" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="737" y="229" font-size="10">30</text>
+<text x="788" y="229" font-size="9" text-anchor="end">65.38</text>
+<text x="762.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Zn</text>
+<text x="762.5" y="271" font-size="7.5" text-anchor="middle">Zinc</text>
+</g>
+<g fill="#227754">
+<rect x="796" y="216" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="801" y="229" font-size="10">31</text>
+<text x="852" y="229" font-size="9" text-anchor="end">69.723</text>
+<text x="826.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Ga</text>
+<text x="826.5" y="271" font-size="7.5" text-anchor="middle">Gallium</text>
+</g>
+<g fill="#945700">
+<rect x="860" y="216" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="865" y="229" font-size="10">32</text>
+<text x="916" y="229" font-size="9" text-anchor="end">72.63</text>
+<text x="890.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Ge</text>
+<text x="890.5" y="271" font-size="7.5" text-anchor="middle">Germanium</text>
+</g>
+<g fill="#945700">
+<rect x="924" y="216" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="929" y="229" font-size="10">33</text>
+<text x="980" y="229" font-size="9" text-anchor="end">74.922</text>
+<text x="954.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">As</text>
+<text x="954.5" y="271" font-size="7.5" text-anchor="middle">Arsenic</text>
+</g>
+<g fill="#0060f0">
+<rect x="988" y="216" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="993" y="229" font-size="10">34</text>
+<text x="1044" y="229" font-size="9" text-anchor="end">78.971</text>
+<text x="1018.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Se</text>
+<text x="1018.5" y="271" font-size="7.5" text-anchor="middle">Selenium</text>
+</g>
+<g fill="#0060f0">
+<rect x="1052" y="216" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="1057" y="229" font-size="10">35</text>
+<text x="1108" y="229" font-size="9" text-anchor="end">79.904</text>
+<text x="1082.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Br</text>
+<text x="1082.5" y="271" font-size="7.5" text-anchor="middle">Bromine</text>
+</g>
+<g fill="#cd1d5e">
+<rect x="1116" y="216" width="61" height="61" rx="6" fill="#ffe7eb" stroke="#cd1d5e" stroke-opacity="0.35"/>
+<text x="1121" y="229" font-size="10">36</text>
+<text x="1172" y="229" font-size="9" text-anchor="end">83.798</text>
+<text x="1146.5" y="254" font-size="20" font-weight="bold" text-anchor="middle">Kr</text>
+<text x="1146.5" y="271" font-size="7.5" text-anchor="middle">Krypton</text>
+</g>
+<g fill="#00758c">
+<rect x="28" y="280" width="61" height="61" rx="6" fill="#d8f8ff" stroke="#00758c" stroke-opacity="0.35"/>
+<text x="33" y="293" font-size="10">37</text>
+<text x="84" y="293" font-size="9" text-anchor="end">85.468</text>
+<text x="58.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Rb</text>
+<text x="58.5" y="335" font-size="7.5" text-anchor="middle">Rubidium</text>
+</g>
+<g fill="#d60024">
+<rect x="92" y="280" width="61" height="61" rx="6" fill="#ffe7e7" stroke="#d60024" stroke-opacity="0.35"/>
+<text x="97" y="293" font-size="10">38</text>
+<text x="148" y="293" font-size="9" text-anchor="end">87.62</text>
+<text x="122.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Sr</text>
+<text x="122.5" y="335" font-size="7.5" text-anchor="middle">Strontium</text>
+</g>
+<g fill="#6232ec">
+<rect x="156" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="161" y="293" font-size="10">39</text>
+<text x="212" y="293" font-size="9" text-anchor="end">88.906</text>
+<text x="186.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Y</text>
+<text x="186.5" y="335" font-size="7.5" text-anchor="middle">Yttrium</text>
+</g>
+<g fill="#6232ec">
+<rect x="220" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="225" y="293" font-size="10">40</text>
+<text x="276" y="293" font-size="9" text-anchor="end">91.224</text>
+<text x="250.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Zr</text>
+<text x="250.5" y="335" font-size="7.5" text-anchor="middle">Zirconium</text>
+</g>
+<g fill="#6232ec">
+<rect x="284" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="289" y="293" font-size="10">41</text>
+<text x="340" y="293" font-size="9" text-anchor="end">92.906</text>
+<text x="314.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Nb</text>
+<text x="314.5" y="335" font-size="7.5" text-anchor="middle">Niobium</text>
+</g>
+<g fill="#6232ec">
+<rect x="348" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="353" y="293" font-size="10">42</text>
+<text x="404" y="293" font-size="9" text-anchor="end">95.95</text>
+<text x="378.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Mo</text>
+<text x="378.5" y="335" font-size="7.5" text-anchor="middle">Molybdenum</text>
+</g>
+<g fill="#6232ec">
+<rect x="412" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="417" y="293" font-size="10">43</text>
+<text x="468" y="293" font-size="9" text-anchor="end">[97]</text>
+<text x="442.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Tc</text>
+<text x="442.5" y="335" font-size="7.5" text-anchor="middle">Technetium</text>
+</g>
+<g fill="#6232ec">
+<rect x="476" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="481" y="293" font-size="10">44</text>
+<text x="532" y="293" font-size="9" text-anchor="end">101.07</text>
+<text x="506.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Ru</text>
+<text x="506.5" y="335" font-size="7.5" text-anchor="middle">Ruthenium</text>
+</g>
+<g fill="#6232ec">
+<rect x="540" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="545" y="293" font-size="10">45</text>
+<text x="596" y="293" font-size="9" text-anchor="end">102.905</text>
+<text x="570.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Rh</text>
+<text x="570.5" y="335" font-size="7.5" text-anchor="middle">Rhodium</text>
+</g>
+<g fill="#6232ec">
+<rect x="604" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="609" y="293" font-size="10">46</text>
+<text x="660" y="293" font-size="9" text-anchor="end">106.42</text>
+<text x="634.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Pd</text>
+<text x="634.5" y="335" font-size="7.5" text-anchor="middle">Palladium</text>
+</g>
+<g fill="#6232ec">
+<rect x="668" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="673" y="293" font-size="10">47</text>
+<text x="724" y="293" font-size="9" text-anchor="end">107.868</text>
+<text x="698.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Ag</text>
+<text x="698.5" y="335" font-size="7.5" text-anchor="middle">Silver</text>
+</g>
+<g fill="#6232ec">
+<rect x="732" y="280" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="737" y="293" font-size="10">48</text>
+<text x="788" y="293" font-size="9" text-anchor="end">112.414</text>
+<text x="762.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Cd</text>
+<text x="762.5" y="335" font-size="7.5" text-anchor="middle">Cadmium</text>
+</g>
+<g fill="#227754">
+<rect x="796" y="280" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="801" y="293" font-size="10">49</text>
+<text x="852" y="293" font-size="9" text-anchor="end">114.818</text>
+<text x="826.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">In</text>
+<text x="826.5" y="335" font-size="7.5" text-anchor="middle">Indium</text>
+</g>
+<g fill="#227754">
+<rect x="860" y="280" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="865" y="293" font-size="10">50</text>
+<text x="916" y="293" font-size="9" text-anchor="end">118.71</text>
+<text x="890.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Sn</text>
+<text x="890.5" y="335" font-size="7.5" text-anchor="middle">Tin</text>
+</g>
+<g fill="#945700">
+<rect x="924" y="280" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="929" y="293" font-size="10">51</text>
+<text x="980" y="293" font-size="9" text-anchor="end">121.76</text>
+<text x="954.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Sb</text>
+<text x="954.5" y="335" font-size="7.5" text-anchor="middle">Antimony</text>
+</g>
+<g fill="#945700">
+<rect x="988" y="280" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="993" y="293" font-size="10">52</text>
+<text x="1044" y="293" font-size="9" text-anchor="end">127.6</text>
+<text x="1018.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Te</text>
+<text x="1018.5" y="335" font-size="7.5" text-anchor="middle">Tellurium</text>
+</g>
+<g fill="#0060f0">
+<rect x="1052" y="280" width="61" height="61" rx="6" fill="#e2eeff" stroke="#0060f0" stroke-opacity="0.35"/>
+<text x="1057" y="293" font-size="10">53</text>
+<text x="1108" y="293" font-size="9" text-anchor="end">126.904</text>
+<text x="1082.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">I</text>
+<text x="1082.5" y="335" font-size="7.5" text-anchor="middle">Iodine</text>
+</g>
+<g fill="#cd1d5e">
+<rect x="1116" y="280" width="61" height="61" rx="6" fill="#ffe7eb" stroke="#cd1d5e" stroke-opacity="0.35"/>
+<text x="1121" y="293" font-size="10">54</text>
+<text x="1172" y="293" font-size="9" text-anchor="end">131.293</text>
+<text x="1146.5" y="318" font-size="20" font-weight="bold" text-anchor="middle">Xe</text>
+<text x="1146.5" y="335" font-size="7.5" text-anchor="middle">Xenon</text>
+</g>
+<g fill="#00758c">
+<rect x="28" y="344" width="61" height="61" rx="6" fill="#d8f8ff" stroke="#00758c" stroke-opacity="0.35"/>
+<text x="33" y="357" font-size="10">55</text>
+<text x="84" y="357" font-size="9" text-anchor="end">132.905</text>
+<text x="58.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Cs</text>
+<text x="58.5" y="399" font-size="7.5" text-anchor="middle">Cesium</text>
+</g>
+<g fill="#d60024">
+<rect x="92" y="344" width="61" height="61" rx="6" fill="#ffe7e7" stroke="#d60024" stroke-opacity="0.35"/>
+<text x="97" y="357" font-size="10">56</text>
+<text x="148" y="357" font-size="9" text-anchor="end">137.327</text>
+<text x="122.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Ba</text>
+<text x="122.5" y="399" font-size="7.5" text-anchor="middle">Barium</text>
+</g>
+<g fill="#003355">
+<rect x="156" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="161" y="565" font-size="10">57</text>
+<text x="212" y="565" font-size="9" text-anchor="end">138.905</text>
+<text x="186.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">La</text>
+<text x="186.5" y="607" font-size="7.5" text-anchor="middle">Lanthanum</text>
+</g>
+<g fill="#003355">
+<rect x="220" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="225" y="565" font-size="10">58</text>
+<text x="276" y="565" font-size="9" text-anchor="end">140.116</text>
+<text x="250.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Ce</text>
+<text x="250.5" y="607" font-size="7.5" text-anchor="middle">Cerium</text>
+</g>
+<g fill="#003355">
+<rect x="284" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="289" y="565" font-size="10">59</text>
+<text x="340" y="565" font-size="9" text-anchor="end">140.908</text>
+<text x="314.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Pr</text>
+<text x="314.5" y="607" font-size="7.5" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">Praseodymium</text>
+</g>
+<g fill="#003355">
+<rect x="348" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="353" y="565" font-size="10">60</text>
+<text x="404" y="565" font-size="9" text-anchor="end">144.242</text>
+<text x="378.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Nd</text>
+<text x="378.5" y="607" font-size="7.5" text-anchor="middle">Neodymium</text>
+</g>
+<g fill="#003355">
+<rect x="412" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="417" y="565" font-size="10">61</text>
+<text x="468" y="565" font-size="9" text-anchor="end">[145]</text>
+<text x="442.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Pm</text>
+<text x="442.5" y="607" font-size="7.5" text-anchor="middle">Promethium</text>
+</g>
+<g fill="#003355">
+<rect x="476" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="481" y="565" font-size="10">62</text>
+<text x="532" y="565" font-size="9" text-anchor="end">150.36</text>
+<text x="506.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Sm</text>
+<text x="506.5" y="607" font-size="7.5" text-anchor="middle">Samarium</text>
+</g>
+<g fill="#003355">
+<rect x="540" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="545" y="565" font-size="10">63</text>
+<text x="596" y="565" font-size="9" text-anchor="end">151.964</text>
+<text x="570.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Eu</text>
+<text x="570.5" y="607" font-size="7.5" text-anchor="middle">Europium</text>
+</g>
+<g fill="#003355">
+<rect x="604" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="609" y="565" font-size="10">64</text>
+<text x="660" y="565" font-size="9" text-anchor="end">157.25</text>
+<text x="634.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Gd</text>
+<text x="634.5" y="607" font-size="7.5" text-anchor="middle">Gadolinium</text>
+</g>
+<g fill="#003355">
+<rect x="668" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="673" y="565" font-size="10">65</text>
+<text x="724" y="565" font-size="9" text-anchor="end">158.925</text>
+<text x="698.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Tb</text>
+<text x="698.5" y="607" font-size="7.5" text-anchor="middle">Terbium</text>
+</g>
+<g fill="#003355">
+<rect x="732" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="737" y="565" font-size="10">66</text>
+<text x="788" y="565" font-size="9" text-anchor="end">162.5</text>
+<text x="762.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Dy</text>
+<text x="762.5" y="607" font-size="7.5" text-anchor="middle">Dysprosium</text>
+</g>
+<g fill="#003355">
+<rect x="796" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="801" y="565" font-size="10">67</text>
+<text x="852" y="565" font-size="9" text-anchor="end">164.93</text>
+<text x="826.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Ho</text>
+<text x="826.5" y="607" font-size="7.5" text-anchor="middle">Holmium</text>
+</g>
+<g fill="#003355">
+<rect x="860" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="865" y="565" font-size="10">68</text>
+<text x="916" y="565" font-size="9" text-anchor="end">167.259</text>
+<text x="890.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Er</text>
+<text x="890.5" y="607" font-size="7.5" text-anchor="middle">Erbium</text>
+</g>
+<g fill="#003355">
+<rect x="924" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="929" y="565" font-size="10">69</text>
+<text x="980" y="565" font-size="9" text-anchor="end">168.934</text>
+<text x="954.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Tm</text>
+<text x="954.5" y="607" font-size="7.5" text-anchor="middle">Thulium</text>
+</g>
+<g fill="#003355">
+<rect x="988" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="993" y="565" font-size="10">70</text>
+<text x="1044" y="565" font-size="9" text-anchor="end">173.045</text>
+<text x="1018.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Yb</text>
+<text x="1018.5" y="607" font-size="7.5" text-anchor="middle">Ytterbium</text>
+</g>
+<g fill="#003355">
+<rect x="1052" y="552" width="61" height="61" rx="6" fill="#dff3ff" stroke="#003355" stroke-opacity="0.35"/>
+<text x="1057" y="565" font-size="10">71</text>
+<text x="1108" y="565" font-size="9" text-anchor="end">174.967</text>
+<text x="1082.5" y="590" font-size="20" font-weight="bold" text-anchor="middle">Lu</text>
+<text x="1082.5" y="607" font-size="7.5" text-anchor="middle">Lutetium</text>
+</g>
+<g fill="#6232ec">
+<rect x="220" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="225" y="357" font-size="10">72</text>
+<text x="276" y="357" font-size="9" text-anchor="end">178.486</text>
+<text x="250.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Hf</text>
+<text x="250.5" y="399" font-size="7.5" text-anchor="middle">Hafnium</text>
+</g>
+<g fill="#6232ec">
+<rect x="284" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="289" y="357" font-size="10">73</text>
+<text x="340" y="357" font-size="9" text-anchor="end">180.948</text>
+<text x="314.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Ta</text>
+<text x="314.5" y="399" font-size="7.5" text-anchor="middle">Tantalum</text>
+</g>
+<g fill="#6232ec">
+<rect x="348" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="353" y="357" font-size="10">74</text>
+<text x="404" y="357" font-size="9" text-anchor="end">183.84</text>
+<text x="378.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">W</text>
+<text x="378.5" y="399" font-size="7.5" text-anchor="middle">Tungsten</text>
+</g>
+<g fill="#6232ec">
+<rect x="412" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="417" y="357" font-size="10">75</text>
+<text x="468" y="357" font-size="9" text-anchor="end">186.207</text>
+<text x="442.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Re</text>
+<text x="442.5" y="399" font-size="7.5" text-anchor="middle">Rhenium</text>
+</g>
+<g fill="#6232ec">
+<rect x="476" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="481" y="357" font-size="10">76</text>
+<text x="532" y="357" font-size="9" text-anchor="end">190.23</text>
+<text x="506.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Os</text>
+<text x="506.5" y="399" font-size="7.5" text-anchor="middle">Osmium</text>
+</g>
+<g fill="#6232ec">
+<rect x="540" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="545" y="357" font-size="10">77</text>
+<text x="596" y="357" font-size="9" text-anchor="end">192.217</text>
+<text x="570.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Ir</text>
+<text x="570.5" y="399" font-size="7.5" text-anchor="middle">Iridium</text>
+</g>
+<g fill="#6232ec">
+<rect x="604" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="609" y="357" font-size="10">78</text>
+<text x="660" y="357" font-size="9" text-anchor="end">195.084</text>
+<text x="634.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Pt</text>
+<text x="634.5" y="399" font-size="7.5" text-anchor="middle">Platinum</text>
+</g>
+<g fill="#6232ec">
+<rect x="668" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="673" y="357" font-size="10">79</text>
+<text x="724" y="357" font-size="9" text-anchor="end">196.967</text>
+<text x="698.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Au</text>
+<text x="698.5" y="399" font-size="7.5" text-anchor="middle">Gold</text>
+</g>
+<g fill="#6232ec">
+<rect x="732" y="344" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="737" y="357" font-size="10">80</text>
+<text x="788" y="357" font-size="9" text-anchor="end">200.592</text>
+<text x="762.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Hg</text>
+<text x="762.5" y="399" font-size="7.5" text-anchor="middle">Mercury</text>
+</g>
+<g fill="#227754">
+<rect x="796" y="344" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="801" y="357" font-size="10">81</text>
+<text x="852" y="357" font-size="9" text-anchor="end">204.38</text>
+<text x="826.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Tl</text>
+<text x="826.5" y="399" font-size="7.5" text-anchor="middle">Thallium</text>
+</g>
+<g fill="#227754">
+<rect x="860" y="344" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="865" y="357" font-size="10">82</text>
+<text x="916" y="357" font-size="9" text-anchor="end">207.2</text>
+<text x="890.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Pb</text>
+<text x="890.5" y="399" font-size="7.5" text-anchor="middle">Lead</text>
+</g>
+<g fill="#227754">
+<rect x="924" y="344" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="929" y="357" font-size="10">83</text>
+<text x="980" y="357" font-size="9" text-anchor="end">208.98</text>
+<text x="954.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Bi</text>
+<text x="954.5" y="399" font-size="7.5" text-anchor="middle">Bismuth</text>
+</g>
+<g fill="#227754">
+<rect x="988" y="344" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="993" y="357" font-size="10">84</text>
+<text x="1044" y="357" font-size="9" text-anchor="end">[209]</text>
+<text x="1018.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Po</text>
+<text x="1018.5" y="399" font-size="7.5" text-anchor="middle">Polonium</text>
+</g>
+<g fill="#945700">
+<rect x="1052" y="344" width="61" height="61" rx="6" fill="#fef7e0" stroke="#945700" stroke-opacity="0.35"/>
+<text x="1057" y="357" font-size="10">85</text>
+<text x="1108" y="357" font-size="9" text-anchor="end">[210]</text>
+<text x="1082.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">At</text>
+<text x="1082.5" y="399" font-size="7.5" text-anchor="middle">Astatine</text>
+</g>
+<g fill="#cd1d5e">
+<rect x="1116" y="344" width="61" height="61" rx="6" fill="#ffe7eb" stroke="#cd1d5e" stroke-opacity="0.35"/>
+<text x="1121" y="357" font-size="10">86</text>
+<text x="1172" y="357" font-size="9" text-anchor="end">[222]</text>
+<text x="1146.5" y="382" font-size="20" font-weight="bold" text-anchor="middle">Rn</text>
+<text x="1146.5" y="399" font-size="7.5" text-anchor="middle">Radon</text>
+</g>
+<g fill="#00758c">
+<rect x="28" y="408" width="61" height="61" rx="6" fill="#d8f8ff" stroke="#00758c" stroke-opacity="0.35"/>
+<text x="33" y="421" font-size="10">87</text>
+<text x="84" y="421" font-size="9" text-anchor="end">[223]</text>
+<text x="58.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Fr</text>
+<text x="58.5" y="463" font-size="7.5" text-anchor="middle">Francium</text>
+</g>
+<g fill="#d60024">
+<rect x="92" y="408" width="61" height="61" rx="6" fill="#ffe7e7" stroke="#d60024" stroke-opacity="0.35"/>
+<text x="97" y="421" font-size="10">88</text>
+<text x="148" y="421" font-size="9" text-anchor="end">[226]</text>
+<text x="122.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Ra</text>
+<text x="122.5" y="463" font-size="7.5" text-anchor="middle">Radium</text>
+</g>
+<g fill="#c73200">
+<rect x="156" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="161" y="629" font-size="10">89</text>
+<text x="212" y="629" font-size="9" text-anchor="end">[227]</text>
+<text x="186.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Ac</text>
+<text x="186.5" y="671" font-size="7.5" text-anchor="middle">Actinium</text>
+</g>
+<g fill="#c73200">
+<rect x="220" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="225" y="629" font-size="10">90</text>
+<text x="276" y="629" font-size="9" text-anchor="end">232.038</text>
+<text x="250.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Th</text>
+<text x="250.5" y="671" font-size="7.5" text-anchor="middle">Thorium</text>
+</g>
+<g fill="#c73200">
+<rect x="284" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="289" y="629" font-size="10">91</text>
+<text x="340" y="629" font-size="9" text-anchor="end">231.036</text>
+<text x="314.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Pa</text>
+<text x="314.5" y="671" font-size="7.5" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">Protactinium</text>
+</g>
+<g fill="#c73200">
+<rect x="348" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="353" y="629" font-size="10">92</text>
+<text x="404" y="629" font-size="9" text-anchor="end">238.029</text>
+<text x="378.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">U</text>
+<text x="378.5" y="671" font-size="7.5" text-anchor="middle">Uranium</text>
+</g>
+<g fill="#c73200">
+<rect x="412" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="417" y="629" font-size="10">93</text>
+<text x="468" y="629" font-size="9" text-anchor="end">[237]</text>
+<text x="442.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Np</text>
+<text x="442.5" y="671" font-size="7.5" text-anchor="middle">Neptunium</text>
+</g>
+<g fill="#c73200">
+<rect x="476" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="481" y="629" font-size="10">94</text>
+<text x="532" y="629" font-size="9" text-anchor="end">[244]</text>
+<text x="506.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Pu</text>
+<text x="506.5" y="671" font-size="7.5" text-anchor="middle">Plutonium</text>
+</g>
+<g fill="#c73200">
+<rect x="540" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="545" y="629" font-size="10">95</text>
+<text x="596" y="629" font-size="9" text-anchor="end">[243]</text>
+<text x="570.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Am</text>
+<text x="570.5" y="671" font-size="7.5" text-anchor="middle">Americium</text>
+</g>
+<g fill="#c73200">
+<rect x="604" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="609" y="629" font-size="10">96</text>
+<text x="660" y="629" font-size="9" text-anchor="end">[247]</text>
+<text x="634.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Cm</text>
+<text x="634.5" y="671" font-size="7.5" text-anchor="middle">Curium</text>
+</g>
+<g fill="#c73200">
+<rect x="668" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="673" y="629" font-size="10">97</text>
+<text x="724" y="629" font-size="9" text-anchor="end">[247]</text>
+<text x="698.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Bk</text>
+<text x="698.5" y="671" font-size="7.5" text-anchor="middle">Berkelium</text>
+</g>
+<g fill="#c73200">
+<rect x="732" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="737" y="629" font-size="10">98</text>
+<text x="788" y="629" font-size="9" text-anchor="end">[251]</text>
+<text x="762.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Cf</text>
+<text x="762.5" y="671" font-size="7.5" text-anchor="middle">Californium</text>
+</g>
+<g fill="#c73200">
+<rect x="796" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="801" y="629" font-size="10">99</text>
+<text x="852" y="629" font-size="9" text-anchor="end">[252]</text>
+<text x="826.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Es</text>
+<text x="826.5" y="671" font-size="7.5" text-anchor="middle">Einsteinium</text>
+</g>
+<g fill="#c73200">
+<rect x="860" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="865" y="629" font-size="10">100</text>
+<text x="916" y="629" font-size="9" text-anchor="end">[257]</text>
+<text x="890.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Fm</text>
+<text x="890.5" y="671" font-size="7.5" text-anchor="middle">Fermium</text>
+</g>
+<g fill="#c73200">
+<rect x="924" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="929" y="629" font-size="10">101</text>
+<text x="980" y="629" font-size="9" text-anchor="end">[258]</text>
+<text x="954.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Md</text>
+<text x="954.5" y="671" font-size="7.5" text-anchor="middle">Mendelevium</text>
+</g>
+<g fill="#c73200">
+<rect x="988" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="993" y="629" font-size="10">102</text>
+<text x="1044" y="629" font-size="9" text-anchor="end">[259]</text>
+<text x="1018.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">No</text>
+<text x="1018.5" y="671" font-size="7.5" text-anchor="middle">Nobelium</text>
+</g>
+<g fill="#c73200">
+<rect x="1052" y="616" width="61" height="61" rx="6" fill="#ffe6d4" stroke="#c73200" stroke-opacity="0.35"/>
+<text x="1057" y="629" font-size="10">103</text>
+<text x="1108" y="629" font-size="9" text-anchor="end">[262]</text>
+<text x="1082.5" y="654" font-size="20" font-weight="bold" text-anchor="middle">Lr</text>
+<text x="1082.5" y="671" font-size="7.5" text-anchor="middle">Lawrencium</text>
+</g>
+<g fill="#6232ec">
+<rect x="220" y="408" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="225" y="421" font-size="10">104</text>
+<text x="276" y="421" font-size="9" text-anchor="end">[267]</text>
+<text x="250.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Rf</text>
+<text x="250.5" y="463" font-size="7.5" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">Rutherfordium</text>
+</g>
+<g fill="#6232ec">
+<rect x="284" y="408" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="289" y="421" font-size="10">105</text>
+<text x="340" y="421" font-size="9" text-anchor="end">[270]</text>
+<text x="314.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Db</text>
+<text x="314.5" y="463" font-size="7.5" text-anchor="middle">Dubnium</text>
+</g>
+<g fill="#6232ec">
+<rect x="348" y="408" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="353" y="421" font-size="10">106</text>
+<text x="404" y="421" font-size="9" text-anchor="end">[269]</text>
+<text x="378.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Sg</text>
+<text x="378.5" y="463" font-size="7.5" text-anchor="middle">Seaborgium</text>
+</g>
+<g fill="#6232ec">
+<rect x="412" y="408" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="417" y="421" font-size="10">107</text>
+<text x="468" y="421" font-size="9" text-anchor="end">[270]</text>
+<text x="442.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Bh</text>
+<text x="442.5" y="463" font-size="7.5" text-anchor="middle">Bohrium</text>
+</g>
+<g fill="#6232ec">
+<rect x="476" y="408" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="481" y="421" font-size="10">108</text>
+<text x="532" y="421" font-size="9" text-anchor="end">[270]</text>
+<text x="506.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Hs</text>
+<text x="506.5" y="463" font-size="7.5" text-anchor="middle">Hassium</text>
+</g>
+<g fill="#3f374f">
+<rect x="540" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="545" y="421" font-size="10">109</text>
+<text x="596" y="421" font-size="9" text-anchor="end">[278]</text>
+<text x="570.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Mt</text>
+<text x="570.5" y="463" font-size="7.5" text-anchor="middle">Meitnerium</text>
+</g>
+<g fill="#3f374f">
+<rect x="604" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="609" y="421" font-size="10">110</text>
+<text x="660" y="421" font-size="9" text-anchor="end">[281]</text>
+<text x="634.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Ds</text>
+<text x="634.5" y="463" font-size="7.5" text-anchor="middle" textLength="55" lengthAdjust="spacingAndGlyphs">Darmstadtium</text>
+</g>
+<g fill="#3f374f">
+<rect x="668" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="673" y="421" font-size="10">111</text>
+<text x="724" y="421" font-size="9" text-anchor="end">[281]</text>
+<text x="698.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Rg</text>
+<text x="698.5" y="463" font-size="7.5" text-anchor="middle">Roentgenium</text>
+</g>
+<g fill="#6232ec">
+<rect x="732" y="408" width="61" height="61" rx="6" fill="#f3e8fd" stroke="#6232ec" stroke-opacity="0.35"/>
+<text x="737" y="421" font-size="10">112</text>
+<text x="788" y="421" font-size="9" text-anchor="end">[285]</text>
+<text x="762.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Cn</text>
+<text x="762.5" y="463" font-size="7.5" text-anchor="middle">Copernicium</text>
+</g>
+<g fill="#3f374f">
+<rect x="796" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="801" y="421" font-size="10">113</text>
+<text x="852" y="421" font-size="9" text-anchor="end">[286]</text>
+<text x="826.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Nh</text>
+<text x="826.5" y="463" font-size="7.5" text-anchor="middle">Nihonium</text>
+</g>
+<g fill="#227754">
+<rect x="860" y="408" width="61" height="61" rx="6" fill="#d6f9e8" stroke="#227754" stroke-opacity="0.35"/>
+<text x="865" y="421" font-size="10">114</text>
+<text x="916" y="421" font-size="9" text-anchor="end">[289]</text>
+<text x="890.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Fl</text>
+<text x="890.5" y="463" font-size="7.5" text-anchor="middle">Flerovium</text>
+</g>
+<g fill="#3f374f">
+<rect x="924" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="929" y="421" font-size="10">115</text>
+<text x="980" y="421" font-size="9" text-anchor="end">[289]</text>
+<text x="954.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Mc</text>
+<text x="954.5" y="463" font-size="7.5" text-anchor="middle">Moscovium</text>
+</g>
+<g fill="#3f374f">
+<rect x="988" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="993" y="421" font-size="10">116</text>
+<text x="1044" y="421" font-size="9" text-anchor="end">[293]</text>
+<text x="1018.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Lv</text>
+<text x="1018.5" y="463" font-size="7.5" text-anchor="middle">Livermorium</text>
+</g>
+<g fill="#3f374f">
+<rect x="1052" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="1057" y="421" font-size="10">117</text>
+<text x="1108" y="421" font-size="9" text-anchor="end">[293]</text>
+<text x="1082.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Ts</text>
+<text x="1082.5" y="463" font-size="7.5" text-anchor="middle">Tennessine</text>
+</g>
+<g fill="#3f374f">
+<rect x="1116" y="408" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="1121" y="421" font-size="10">118</text>
+<text x="1172" y="421" font-size="9" text-anchor="end">[294]</text>
+<text x="1146.5" y="446" font-size="20" font-weight="bold" text-anchor="middle">Og</text>
+<text x="1146.5" y="463" font-size="7.5" text-anchor="middle">Oganesson</text>
+</g>
+<g fill="#3f374f">
+<rect x="28" y="472" width="61" height="61" rx="6" fill="#e7e7ea" stroke="#3f374f" stroke-opacity="0.35"/>
+<text x="33" y="485" font-size="10">119</text>
+<text x="84" y="485" font-size="9" text-anchor="end">[315]</text>
+<text x="58.5" y="510" font-size="20" font-weight="bold" text-anchor="middle">Uue</text>
+<text x="58.5" y="527" font-size="7.5" text-anchor="middle">Ununennium</text>
+</g>
+</svg>
